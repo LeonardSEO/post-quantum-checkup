@@ -1,0 +1,14 @@
+interface:
+  display_name: Post-Quantum Checkup
+  short_description: Assess and improve post-quantum readiness
+  default_prompt: Use $post-quantum-checkup to assess this environment and prioritize
+    verified improvements.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
