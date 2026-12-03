@@ -14,10 +14,10 @@ Cloudflare put a date on its own migration: **2027**. On December 2, 2026, Amazo
 
 ## Quick start
 
-Install the folder containing `SKILL.md` in your agent’s skills directory. From a local checkout, clients using the skills CLI can install it with:
+Install the skill directly from GitHub:
 
 ```sh
-npx skills add . --skill post-quantum-checkup
+npx skills add LeonardSEO/post-quantum-checkup --skill post-quantum-checkup
 ```
 
 Open your project in Codex and ask:
